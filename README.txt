@@ -1,0 +1,5 @@
+WebWatch Unlimited — local prototype
+Requires Python 3 and Beautiful Soup. No paid service or account.
+Android: install Termux from F-Droid, then run pkg install python; pip install beautifulsoup4. Extract this ZIP into a folder accessible to Termux (termux-setup-storage may be needed), cd into that folder, and run python app.py. Open http://127.0.0.1:8765 in Chrome.
+Windows/macOS/Linux: install Python 3, open a terminal in this folder, run python -m pip install beautifulsoup4, then python app.py (use python3 if necessary). Open the same address.
+Keep the server running. Ctrl+C stops monitoring. Database is watch.db. No software-imposed monitor count cap. Checks run sequentially, so intervals are best effort. Respect website limits. Only server-rendered HTML text is supported; JavaScript-only sites, login, visual selection and cloud alerts are not supported. Browser alerts require an open dashboard and browser support. Android may suspend Termux in background. Do not expose the server publicly.
